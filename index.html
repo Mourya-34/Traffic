@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+
+
+        }
+
+        .cse {
+            background-color: red;
+            height: 100dvh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url(image.png);
+
+        }
+
+        .box {
+
+            width: 500px;
+            background-color: beige;
+            color: black;
+            margin: 10px;
+
+
+
+
+
+        }
+
+        .box {
+            width: 500px;
+            height: 360px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow:
+                0 8px 32px rgba(0, 0, 0, 0.1),
+                inset 0 1px 0 rgba(255, 255, 255, 0.5),
+                inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+                inset 0 0 20px 10px rgba(255, 255, 255, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg,
+                    transparent,
+                    rgba(255, 255, 255, 0.8),
+                    transparent);
+        }
+
+        .box::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width:500px;
+            height: 100%;
+            background: linear-gradient(180deg,
+                    rgba(255, 255, 255, 0.8),
+                    transparent,
+                    rgba(255, 255, 255, 0.3));
+        }
+
+        .abc {
+            display: flex;
+            flex-direction: column;
+            padding: 20px 30px;
+            margin: 30px;
+        }
+
+        .efg {
+            font-size: 20px;
+            padding: 10px 20px;
+            border-radius: 25px;
+            margin: 10px;
+            border: 2px solid black;
+        }
+
+        .gfg {
+            font-size: 20px;
+            padding: 10px 20px;
+            border-radius: 25px;
+            margin: 10px;
+            border: 2px solid black;
+        }
+
+        .submit {
+            font-size: 20px;
+            border-radius: 25px;
+            border: 2px solid gray;
+            background-color: gray;
+            margin: 10px;
+            padding: 20px;
+            cursor: pointer;
+
+        }
+
+        .reset {
+            font-size: 20px;
+            border-radius: 25px;
+            border: 2px solid red;
+            background-color: red;
+            margin: 10px;
+            padding: 20px;
+            cursor: pointer;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cse">
+
+
+        <div class="box">
+            <h1 align="center">Login Page</h1>
+            <div class="abc">
+
+
+                <form action=""></form>
+                <input class="efg" type="email" name="" id="" placeholder="Enter your email">
+                <input class="gfg" type="password" name="" id="" placeholder="Enter your password"><br><br>
+
+                <div>
+                    <input class="submit" type="submit" value="submit">
+                    <input class="reset" type="reset" value="reset">
+                </div>
+
+
+</body>
+
+</html>
